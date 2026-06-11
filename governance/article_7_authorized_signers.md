@@ -11,6 +11,7 @@ The following individuals are hereby authorized to sign documents and submit fil
 - **Domenic Garza** (Primary)
   - EIN applications and amendments
   - Secretary of State filings
+pending legal statue and federal approval. <block> 
   - Banking and financial institution documents  
   - Contracts and agreements under $50,000
   - Regulatory compliance submissions
